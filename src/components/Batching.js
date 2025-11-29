@@ -9,7 +9,7 @@ const Batching = () => {
   //   };
   return (
     <div>
-      <h1>{num}</h1>
+      <h1>number is:{num}</h1>
       <button
         onClick={() => {
           setNum((num) => num + 1);
