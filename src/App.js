@@ -1,24 +1,50 @@
-import logo from './logo.svg';
-import './App.css';
+import logo from "./logo.svg";
+import "./App.css";
+import React, { Component } from "react";
+import Login from "./components/Login";
+import { Route, Routes, BrowserRouter, Outlet } from "react-router-dom";
+import Products from "./components/ProductsListing";
+import ProductDetails from "./components/ProductDetails";
+import Cart from "./components/Cart";
+import Profile from "./components/Profile";
+import Header from "./components/Header";
+import Payment from "./components/Payment";
+import Parent from "./components/Parent";
+import PropsState from "./components/PropsState";
+import Demo from "./components/Demo";
+import UseRef from "./components/UseRef";
+import ReactRefExample from "./components/UseRef";
+import UseContextExample from "./components/UseContextExample";
+import Batching from "./components/Batching";
 
+// function Layout() {
+//   return (
+//     <>
+//       <Header />
+//       <Outlet />
+//     </>
+//   );
+// }
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    // <Parent />
+    // <PropsState />
+    // <Demo />
+    // <ReactRefExample />
+    // <UseContextExample />
+    <Batching />
+    // <BrowserRouter>
+    //   <Routes>
+    //     <Route index element={<Login />} />
+    //     <Route element={<Layout />}>
+    //       <Route path="/Products" element={<Products />} />
+    //       <Route path="/ProductDetails" element={<ProductDetails />} />
+    //       <Route path="/Cart" element={<Cart />} />
+    //       <Route path="/Profile" element={<Profile />} />
+    //       <Route path="/Payment" element={<Payment />} />
+    //     </Route>
+    //   </Routes>
+    // </BrowserRouter>
   );
 }
 
