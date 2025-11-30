@@ -16,35 +16,37 @@ import UseRef from "./components/UseRef";
 import ReactRefExample from "./components/UseRef";
 import UseContextExample from "./components/UseContextExample";
 import Batching from "./components/Batching";
+import Arrays from "./components/Arrays";
 
-function Layout() {
-  return (
-    <>
-      <Header />
-      <Outlet />
-    </>
-  );
-}
+// function Layout() {
+//   return (
+//     <>
+//       <Header />
+//       <Outlet />
+//     </>
+//   );
+// }
 function App() {
   return (
+    <Arrays />
     // <Parent />
     // <PropsState />
     // <Demo />
     // <ReactRefExample />
     // <UseContextExample />
     // <Batching />
-    <BrowserRouter>
-      <Routes>
-        <Route index element={<Login />} />
-        <Route element={<Layout />}>
-          <Route path="/Products" element={<Products />} />
-          <Route path="/ProductDetails" element={<ProductDetails />} />
-          <Route path="/Cart" element={<Cart />} />
-          <Route path="/Profile" element={<Profile />} />
-          <Route path="/Payment" element={<Payment />} />
-        </Route>
-      </Routes>
-    </BrowserRouter>
+    // <BrowserRouter>
+    //   <Routes>
+    //     <Route index element={<Login />} />
+    //     <Route element={<Layout />}>
+    //       <Route path="/Products" element={<Products />} />
+    //       <Route path="/ProductDetails" element={<ProductDetails />} />
+    //       <Route path="/Cart" element={<Cart />} />
+    //       <Route path="/Profile" element={<Profile />} />
+    //       <Route path="/Payment" element={<Payment />} />
+    //     </Route>
+    //   </Routes>
+    // </BrowserRouter>
   );
 }
 
