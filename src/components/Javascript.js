@@ -105,32 +105,32 @@
 // nested.forEach((item) => item.forEach((x) => console.log("x value", x)));
 
 //recursion function
-function fn(n) {
-  if (n > 0) {
-    console.log("n value", n);
-    fn(n - 1);
-  }
-}
-fn(10);
+// function fn(n) {
+//   if (n > 0) {
+//     console.log("n value", n);
+//     fn(n - 1);
+//   }
+// }
+// fn(10);
 
 //or we can write like this
 
-function countdown(n) {
-  if (n === 0) {
-    console.log("Done!");
-    return;
-  }
+// function countdown(n) {
+//   if (n === 0) {
+//     console.log("Done!");
+//     return;
+//   }
 
-  console.log(n);
-  countdown(n - 1); // recursive call
-}
+//   console.log(n);
+//   countdown(n - 1); // recursive call
+// }
 
-countdown(10);
+// countdown(10);
 
-function sum(num) {
-  if (num == 0) {
-    return 0;
-  }
-  return num + sum(num - 1);
-}
-console.log("sum of numbers is", sum(5));
+// function sum(num) {
+//   if (num == 0) {
+//     return 0;
+//   }
+//   return num + sum(num - 1);
+// }
+// console.log("sum of numbers is", sum(5));
