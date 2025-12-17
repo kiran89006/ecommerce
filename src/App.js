@@ -26,9 +26,17 @@ import NewProducts from "./components/NewProducts";
 import Users from "./components/Users";
 import UserDetails from "./components/UserDetails";
 import Admin from "./components/Admin";
+import CakeShop from "./components/CakeShop";
+import CakeShop2 from "./components/CakeShop2";
+import Counter from "./components/concepts";
+import Cpp from "./components/concepts";
+import DocTitleOne from "./components/DocTitleOne";
+import DocTitleTwo from "./components/DocTitleTwo";
+import CounterOne from "./components/CounterOne";
+import CounterTwo from "./components/CounterTwo";
+import UserForm from "./components/UserForm";
 
 const LazyAbout = React.lazy(() => import("./components/About"));
-
 // function Layout() {
 //   return (
 //     <>
@@ -39,46 +47,58 @@ const LazyAbout = React.lazy(() => import("./components/About"));
 // }
 function App() {
   return (
+    <>
+      {/* <CakeShop />
+      <CakeShop2 /> */}
+      {/* <Counter /> */}
+      {/* <Cpp /> */}
+      {/* <DocTitleOne />
+      <DocTitleTwo /> */}
+      <CounterOne />
+      <CounterTwo />
+      <UserForm />
+    </>
+
     // <Parent />
     // <PropsState />
     // <Demo />
     // <ReactRefExample />
     // <UseContextExample />
     // <Batching />
-    <BrowserRouter>
-      <NavBar />
-      <Routes>
-        {/* <Route index element={<Login />} />
-        <Route element={<Layout />}>
-          <Route path="/Products" element={<Products />} />
-          <Route path="/ProductDetails" element={<ProductDetails />} />
-          <Route path="/Cart" element={<Cart />} />
-          <Route path="/Profile" element={<Profile />} />
-          <Route path="/Payment" element={<Payment />} /> */}
-        {/* </Route> */}
+    // <BrowserRouter>
+    //   <NavBar />
+    //   <Routes>
+    //     {/* <Route index element={<Login />} />
+    //     <Route element={<Layout />}>
+    //       <Route path="/Products" element={<Products />} />
+    //       <Route path="/ProductDetails" element={<ProductDetails />} />
+    //       <Route path="/Cart" element={<Cart />} />
+    //       <Route path="/Profile" element={<Profile />} />
+    //       <Route path="/Payment" element={<Payment />} /> */}
+    //     {/* </Route> */}
 
-        <Route path="/" element={<Home />} />
-        <Route
-          path="/About"
-          element={
-            <React.Suspense fallback="Loading......">
-              <LazyAbout />
-            </React.Suspense>
-          }
-        />
-        <Route path="Order_Summary" element={<Order_Summary />} />
-        <Route path="*" element={<NoMatch />} />
-        <Route path="product" element={<Product />}>
-          <Route index element={<FeaturedProducts />} />
-          <Route path="featured" element={<FeaturedProducts />} />
-          <Route path="new" element={<NewProducts />} />
-        </Route>
-        <Route path="users" element={<Users />}>
-          <Route path=":userId" element={<UserDetails />} />
-          <Route path="admin" element={<Admin />} />
-        </Route>
-      </Routes>
-    </BrowserRouter>
+    //     <Route path="/" element={<Home />} />
+    //     <Route
+    //       path="/About"
+    //       element={
+    //         <React.Suspense fallback="Loading......">
+    //           <LazyAbout />
+    //         </React.Suspense>
+    //       }
+    //     />
+    //     <Route path="Order_Summary" element={<Order_Summary />} />
+    //     <Route path="*" element={<NoMatch />} />
+    //     <Route path="product" element={<Product />}>
+    //       <Route index element={<FeaturedProducts />} />
+    //       <Route path="featured" element={<FeaturedProducts />} />
+    //       <Route path="new" element={<NewProducts />} />
+    //     </Route>
+    //     <Route path="users" element={<Users />}>
+    //       <Route path=":userId" element={<UserDetails />} />
+    //       <Route path="admin" element={<Admin />} />
+    //     </Route>
+    //   </Routes>
+    // </BrowserRouter>
   );
 }
 

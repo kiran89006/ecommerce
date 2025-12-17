@@ -136,6 +136,3 @@
 // console.log("sum of numbers is", sum(5));
 
 //React only supports event bubbling (not capturing) unless you use special names.
-<div onClick={() => console.log("Parent")}>
-  <button onClick={() => console.log("Child")}>Click</button>
-</div>;
