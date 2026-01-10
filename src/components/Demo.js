@@ -21,6 +21,9 @@ function Demo() {
     <>
       <h2>Count: {count}</h2>
       <button onClick={() => setCount(count + 1)}>Increment</button>
+      <div onClickCapture={() => console.log("Parent Capture")}>
+        <button onClick={() => console.log("Child")}>Click</button>
+      </div>
     </>
   );
 }
